@@ -1,0 +1,18 @@
+﻿# Visual Studio Code
+.vscode/
+
+# Build outputs
+build/
+Debug/
+Release/
+x64/
+x86/
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+
+# IDE
+.vs/
+*.vcxproj.user
